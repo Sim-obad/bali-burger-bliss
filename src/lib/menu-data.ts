@@ -266,7 +266,7 @@ const allMenuCategories: MenuCategory[] = [
     id: "desserts",
     title: "SWEETS",
     icon: SundaeIcon,
-    tagline: "Milkshakes, cookies, brownies and sundaes.",
+    tagline: "Milkshakes, cookies and brownies.",
     items: [
       {
         group: "MILKSHAKES*",
@@ -289,9 +289,10 @@ const allMenuCategories: MenuCategory[] = [
         name: "Plain",
         description: "",
         price: "38K",
+        hidden: true,
       },
-      { group: "SUNDAE*", name: "Caramel", description: "", price: "45K" },
-      { group: "SUNDAE*", name: "Chocolate", description: "", price: "45K" },
+      { group: "SUNDAE*", name: "Caramel", description: "", price: "45K", hidden: true },
+      { group: "SUNDAE*", name: "Chocolate", description: "", price: "45K", hidden: true },
     ],
     extras: {
       title: "Add soft vanilla \n ice cream*",
