@@ -63,6 +63,8 @@ export type MenuCategory = {
     columns?: number;
     /** Group title whose line hosts the compact extras note inline (handwritten style) */
     inlineGroup?: string;
+    /** Keeps the block in the code but hides it from the site */
+    hidden?: boolean;
   };
   /** Small note displayed at the bottom of the card */
   footnote?: string;
@@ -298,6 +300,7 @@ const allMenuCategories: MenuCategory[] = [
       title: "Add soft vanilla \n ice cream*",
       items: [{ price: "+ 20K" }],
       inlineGroup: "DESSERTS",
+      hidden: true,
     },
     // Sundae* note: delivery not available for frozen items
     footnote: "*Not available on delivery\nPrices include tax and service",
@@ -308,4 +311,5 @@ const allMenuCategories: MenuCategory[] = [
 export const menuCategories: MenuCategory[] = allMenuCategories.map((category) => ({
   ...category,
   items: category.items.filter((item) => !item.hidden),
+  extras: category.extras?.hidden ? undefined : category.extras,
 }));
