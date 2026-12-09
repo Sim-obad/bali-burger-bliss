@@ -8,3 +8,5 @@
 > Commits you push to the connected branch sync back to Lovable and show up in
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
+
+- Menu items are hidden with `hidden: true` in `src/lib/menu-data.ts` (filtered in the exported `menuCategories`), never deleted — the owner wants to keep them in the code for later.

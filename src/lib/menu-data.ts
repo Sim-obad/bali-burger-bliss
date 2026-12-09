@@ -34,6 +34,8 @@ export type MenuItem = {
   prices?: string[];
   /** Handwritten labels shown above each price column (ex. small / large) */
   priceLabels?: string[];
+  /** Keeps the item in the code but hides it from the site */
+  hidden?: boolean;
 };
 
 export type MenuExtra = {
@@ -70,7 +72,7 @@ export type MenuCategory = {
  * Single place to edit the menu content.
  * Add / remove items freely — the UI adapts.
  */
-export const menuCategories: MenuCategory[] = [
+const allMenuCategories: MenuCategory[] = [
   {
     id: "burgers",
     title: "Burgers",
@@ -147,7 +149,7 @@ export const menuCategories: MenuCategory[] = [
     id: "sides",
     title: "SIDES",
     icon: FriesIcon,
-    tagline: "Fries, loaded fries, tenders and chili cheese.",
+    tagline: "Fries, loaded fries and tenders.",
     items: [
       {
         name: "Fries",
@@ -187,7 +189,7 @@ export const menuCategories: MenuCategory[] = [
         description: "French fries, crispy tempeh, onions, pickled jalapeños, cheddar sauce & TPBC sauce",
         price: "69K",
       },
-      { name: "Chili Cheese", note: "Coming soon", glutenFree: true, price: "-" },
+      { name: "Chili Cheese", note: "Coming soon", glutenFree: true, price: "-", hidden: true },
     ],
     extras: {
       title: "HOUSE-MADE SAUCE",
@@ -300,3 +302,9 @@ export const menuCategories: MenuCategory[] = [
     footnote: "*Not available on delivery\nPrices include tax and service",
   },
 ];
+
+/** Menu shown on the site: items flagged `hidden` stay in the code but are not displayed. */
+export const menuCategories: MenuCategory[] = allMenuCategories.map((category) => ({
+  ...category,
+  items: category.items.filter((item) => !item.hidden),
+}));
