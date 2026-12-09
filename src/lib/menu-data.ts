@@ -308,8 +308,8 @@ const allMenuCategories: MenuCategory[] = [
 ];
 
 /** Menu shown on the site: items flagged `hidden` stay in the code but are not displayed. */
-export const menuCategories: MenuCategory[] = allMenuCategories.map((category) => ({
+export const menuCategories: MenuCategory[] = allMenuCategories.map(({ extras, ...category }) => ({
   ...category,
   items: category.items.filter((item) => !item.hidden),
-  extras: category.extras?.hidden ? undefined : category.extras,
+  ...(extras && !extras.hidden ? { extras } : {}),
 }));
