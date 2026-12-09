@@ -175,6 +175,16 @@ export const menuCategories: MenuCategory[] = [
         description: "served with your choice of house made sauce we recommend the ranch sauce",
         price: "58K",
       },
+      {
+        name: "Tempeh Loaded Fries",
+        description: "French fries, crispy tempeh, onions, pickles, ranch sauce & cheddar sauce",
+        price: "75K",
+      },
+      {
+        name: "Tempeh Tenders",
+        description: "served with your choice of house made sauce",
+        price: "49K",
+      },
       { name: "Chili Cheese", note: "Coming soon", glutenFree: true, price: "-" },
     ],
     extras: {
