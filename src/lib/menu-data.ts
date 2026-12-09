@@ -75,7 +75,7 @@ export const menuCategories: MenuCategory[] = [
     id: "burgers",
     title: "Burgers",
     icon: BurgerIcon,
-    tagline: "Smash beef or chicken, all on our Potato Buns.",
+    tagline: "Smash beef, chicken or veggie, all on our Potato Buns.",
     priceColumns: ["Make it", "Double"],
     items: [
       {
@@ -115,6 +115,19 @@ export const menuCategories: MenuCategory[] = [
         icon: JalapenoIcon,
         description: "Grilled chicken, cheddar, caramelized onions, pickled jalapeño, lettuce & spicy mayo",
         price: "95K",
+      },
+      {
+        group: "VEGETARIAN BURGER",
+        name: "Veggie Burger",
+        description: "Crispy veggie patty, lettuce, onions, pickles & TPBC* sauce",
+        price: "85K",
+      },
+      {
+        group: "VEGETARIAN BURGER",
+        name: "Spicy Veggie",
+        icon: JalapenoIcon,
+        description: "Crispy veggie patty, cheddar, pickled jalapeños, lettuce & spicy mayo",
+        price: "89K",
       },
     ],
     extras: {
