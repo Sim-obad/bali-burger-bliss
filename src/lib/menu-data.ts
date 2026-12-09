@@ -118,16 +118,16 @@ export const menuCategories: MenuCategory[] = [
       },
       {
         group: "VEGETARIAN BURGER",
-        name: "Veggie Burger",
-        description: "Crispy veggie patty, lettuce, onions, pickles & TPBC* sauce",
-        price: "85K",
+        name: "Tempeh Burger",
+        description: "Crispy tempeh, lettuce, pickles & ranch sauce",
+        price: "79K",
       },
       {
         group: "VEGETARIAN BURGER",
-        name: "Spicy Veggie",
+        name: "Spicy Tempeh Burger",
         icon: JalapenoIcon,
-        description: "Crispy veggie patty, cheddar, pickled jalapeños, lettuce & spicy mayo",
-        price: "89K",
+        description: "Crispy tempeh, caramelized onions, pickled jalapeño, lettuce & spicy mayo",
+        price: "82K",
       },
     ],
     extras: {
